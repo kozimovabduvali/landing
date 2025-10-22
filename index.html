@@ -51,6 +51,7 @@
       padding-top: 20px;
       padding-bottom: 20px;
     }
+
     .logo {
       font-size: 2rem;
       font-weight: bold;
@@ -58,9 +59,11 @@
       cursor: pointer;
       user-select: none;
     }
+    
 
     nav ul {
       display: flex;
+      align-items: center;
       list-style: none;
       gap: 30px;
     }
@@ -236,6 +239,7 @@
 
     /* RESPONSIVE */
     @media (max-width: 992px) {
+
       nav ul,
       .auth {
         display: none;
@@ -244,9 +248,11 @@
       .menu-btn {
         display: flex;
       }
+
       .container {
         padding: 0 20px;
       }
+
       .hero {
         max-width: 550px;
         width: 100%;
@@ -302,14 +308,13 @@
 <body>
   <header>
     <div class="container">
-      <div class="logo" id="openMenu">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-          class="menu-icon">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-        </svg>
-      </div>
-
       <nav class="nav">
+        <div class="logo" id="openMenu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="menu-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </div>
         <ul>
           <li><a href="#">Info</a></li>
           <li><a href="#">Blog</a></li>
